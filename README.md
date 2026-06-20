@@ -1,8 +1,8 @@
-# Student Management System 🎓
+# Student Management System 
 
 A console-based Java application designed to efficiently manage student records using JDBC and MySQL. This project provides a menu-driven interface that allows users to perform CRUD operations, search students, generate branch-wise reports, and identify top-performing students based on CGPA.
 
-## ✨ Features
+## Features
 
 - **Student Record Management:** Add, view, update, and delete student records.
 - **Search Functionality:** Search students by Student ID or Name.
@@ -11,7 +11,7 @@ A console-based Java application designed to efficiently manage student records 
 - **Database Connectivity:** Integrated with MySQL using JDBC.
 - **Exception Handling:** Handles invalid inputs and database-related errors efficiently.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Programming Language:** Java
 - **Database:** MySQL
@@ -19,7 +19,7 @@ A console-based Java application designed to efficiently manage student records 
 - **IDE:** Eclipse / IntelliJ IDEA
 - **Database Tool:** MySQL Workbench
 
-## 🚀 Getting Started
+##  Getting Started
 
 Follow these instructions to run the project on your local machine.
 
@@ -73,7 +73,7 @@ String password = "your_password";
 
 Compile and execute the `Main.java` file from your IDE.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 StudentManagementSystem/
@@ -91,7 +91,7 @@ StudentManagementSystem/
 └── .gitignore
 ```
 
-## 📋 Available Operations
+##  Available Operations
 
 1. Add Student
 2. View All Students
@@ -103,7 +103,7 @@ StudentManagementSystem/
 8. Generate Branch-wise Student Report
 9. Exit
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 - JDBC Connectivity
 - CRUD Operations
@@ -112,7 +112,7 @@ StudentManagementSystem/
 - MySQL Integration with Java
 - Database Design Concepts
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - GUI using Java Swing or JavaFX
 - User Authentication System
@@ -120,12 +120,12 @@ StudentManagementSystem/
 - Advanced Search and Filtering
 - Spring Boot Integration
 
-## 👩‍💻 Author
+##  Author
 
 **Tharigonda Deekshitha**
 
 Aspiring Java Developer | Java | JDBC | MySQL | Data Structures & Algorithms
 
-## ⭐ Support
+##  Support
 
 If you found this project useful, consider giving it a star on GitHub!
